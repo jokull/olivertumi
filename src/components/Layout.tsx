@@ -22,14 +22,14 @@ export function Layout() {
           <div className="max-w-2xl mx-auto px-6 py-3 flex items-center justify-between">
             <Link
               to="/"
-              className="text-lg font-semibold tracking-tight"
+              className="text-base md:text-lg font-semibold tracking-tight"
             >
               Óliver Tumi
             </Link>
             <a
               href="/oliver-tumi-segdu-mer-sogu.pdf"
               download
-              className="text-sm px-4 py-1.5 bg-black text-white hover:bg-black/80 transition-colors"
+              className="text-xs md:text-sm px-3 md:px-4 py-1.5 bg-black text-white hover:bg-black/80 transition-colors"
             >
               Sækja PDF
             </a>

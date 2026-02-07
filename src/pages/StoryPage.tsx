@@ -36,39 +36,39 @@ export function StoryPage() {
     storyIndex < stories.length - 1 ? stories[storyIndex + 1] : null;
 
   return (
-    <article className="max-w-2xl mx-auto px-6 py-16">
+    <article className="max-w-2xl mx-auto px-4 md:px-6 py-10 md:py-16">
       <Link
         to="/"
-        className="text-sm mb-8 inline-block"
+        className="text-xs md:text-sm mb-6 md:mb-8 inline-block"
       >
         &larr; Allar sögur
       </Link>
 
-      <h1 className="text-3xl md:text-4xl font-semibold mb-8">
+      <h1 className="text-2xl md:text-4xl font-semibold mb-6 md:mb-8">
         {story.title}
       </h1>
 
       {story.illustration && (
-        <figure className="my-10">
+        <figure className="my-8 md:my-10">
           <img
             src={story.illustration}
             alt={story.illustrationCaption || story.title}
             className="w-full max-w-lg mx-auto"
           />
           {story.illustrationCaption && (
-            <figcaption className="text-center italic mt-3 text-sm">
+            <figcaption className="text-center italic mt-2 md:mt-3 text-xs md:text-sm">
               {story.illustrationCaption}
             </figcaption>
           )}
         </figure>
       )}
 
-      <div className="text-lg leading-relaxed whitespace-pre-line">
+      <div className="text-base md:text-lg leading-relaxed whitespace-pre-line">
         {story.text}
       </div>
 
       {/* Navigation between stories */}
-      <nav className="flex justify-between items-center mt-16 pt-8 border-t border-black/10">
+      <nav className="flex justify-between items-center mt-10 md:mt-16 pt-6 md:pt-8 border-t border-black/10 text-sm md:text-base">
         {prevStory ? (
           <Link
             to={`/sogur/${prevStory.slug}`}
